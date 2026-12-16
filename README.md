@@ -67,8 +67,3 @@ To generate a production build, run `npm run build` in the frontend directory.
 - **API testing:** import `backend/home-care-connect-midterm.postman_collection.json` into Postman. It contains 54 request definitions. Start the backend first, create prerequisite records, and adjust resource IDs to match the actual IDs in your local database before sending dependent requests. The identity and contact fixtures in the packaged collection are synthetic examples.
 - **Frontend:** run the application and follow the testing scenarios specified in your software testing report. The supplied frontend has no dedicated automated test suite.
 
-The source archives do not contain the final report or separate test-result evidence. Submit any separately produced report, screenshots and results through the required course submission channel, or add them to the repository if appropriate.
-
-## Submission hygiene
-
-Generated frontend dependencies, Maven build artifacts, IDE files, and the old nested Git repository are excluded. Dependency manifests and project source files are retained. Do not commit passwords, actual patient records or personal information.
