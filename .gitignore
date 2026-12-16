@@ -1,0 +1,27 @@
+# Frontend dependencies and outputs
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Backend generated files
+target/
+*.class
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+*.jks
+*.p12
+
+# IDE / OS / logs
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
