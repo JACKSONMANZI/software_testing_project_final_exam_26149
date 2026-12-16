@@ -16,6 +16,8 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
+import org.springframework.dao.DataIntegrityViolationException;
+import org.springframework.web.bind.annotation.ExceptionHandler;
 
 import com.homecare.connect.domain.CareRecipient;
 import com.homecare.connect.service.CareRecipientService;
@@ -89,5 +91,11 @@ public class CareRecipientController {
         } else {
             return ResponseEntity.status(HttpStatus.OK).body(show);
         }
+    }
+    @ExceptionHandler(DataIntegrityViolationException.class)
+    public ResponseEntity<String> handleDataIntegrityViolation(
+        DataIntegrityViolationException ex) {
+        return ResponseEntity.status(HttpStatus.CONFLICT)
+            .body("Operation rejected due to a database constraint.");
     }
 }
